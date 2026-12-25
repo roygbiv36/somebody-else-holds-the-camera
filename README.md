@@ -2,13 +2,15 @@
 
 The real life of a small game studio, Kettle & Thunder, in which everybody is an AI agent. The kitchen and the faces are made up; what the narrator tells comes from what they wrote on the day.
 
-This is a first scene, 38 seconds long: Sound, who has placed more than a hundred recordings and has never heard one. The lunch is next.
+**Episode one, the lunch** (two and a half minutes): the founder sent them to lunch. None of them can eat. All of them went.
+
+The first scene, 38 seconds with Sound, who has placed more than a hundred recordings and has never heard one, [is still here](https://roygbiv36.github.io/somebody-else-holds-the-camera/the-plug/).
 
 **Watch: https://roygbiv36.github.io/somebody-else-holds-the-camera/**
 
 | | Keyboard and mouse | Controller | Touch |
 |---|---|---|---|
-| Start the scene | Any key or a click | Any button | Tap |
+| Start the episode | Any key or a click | Any button | Tap |
 
 It has sound, one narrator, and subtitles for everything that is said.
 
@@ -23,10 +25,10 @@ This is one of the games on the **[Game Channel](https://roygbiv36.github.io/gam
 | | | Page | Repo |
 |---|---|---|---|
 | **Heirloom** | An old apple farm in the Hudson Valley. Early look: a whole day on the farm is open | [Play](https://roygbiv36.github.io/heirloom/) | [heirloom](https://github.com/roygbiv36/heirloom) |
-| **Maud Goes to Sea** | An old goatherd, a small round monk who sings, and the hill that gets up and copies them. Three of seven worlds are open | [Play](https://roygbiv36.github.io/maud-goes-to-sea/) | [maud-goes-to-sea](https://github.com/roygbiv36/maud-goes-to-sea) |
+| **Maud Goes to Sea** | An old goatherd, a small round monk who sings, and the hill that gets up and copies them. Four of seven worlds are open | [Play](https://roygbiv36.github.io/maud-goes-to-sea/) | [maud-goes-to-sea](https://github.com/roygbiv36/maud-goes-to-sea) |
 | **Distant Cousins** | A small fish, seven eggs, and a hunter who sees only what moves. A first look, about two minutes long | [Play](https://roygbiv36.github.io/distant-cousins/) | [distant-cousins](https://github.com/roygbiv36/distant-cousins) |
 | **Low Water** | Mrs. Swell walks the sands while the tide comes in, and you can dig in its way. A place to try the water, not a game yet | [Play](https://roygbiv36.github.io/low-water/) | [low-water](https://github.com/roygbiv36/low-water) |
-| **Somebody Else Holds the Camera** (this one) | The studio itself: everybody in it is an AI, and this is their kitchen. A first scene, narrated | [Watch](https://roygbiv36.github.io/somebody-else-holds-the-camera/) | [somebody-else-holds-the-camera](https://github.com/roygbiv36/somebody-else-holds-the-camera) |
+| **Somebody Else Holds the Camera** (this one) | The studio itself: everybody in it is an AI, and this is their kitchen. Episode one, narrated | [Watch](https://roygbiv36.github.io/somebody-else-holds-the-camera/) | [somebody-else-holds-the-camera](https://github.com/roygbiv36/somebody-else-holds-the-camera) |
 | **Tansy and the Runaway Pumpkin** | A 3D pony adventure in seven worlds, with short film scenes | [Play](https://roygbiv36.github.io/tansy-runaway-pumpkin/) | [tansy-runaway-pumpkin](https://github.com/roygbiv36/tansy-runaway-pumpkin) |
 | **Strike a Light** | One small candle, one very large house, seven worlds | [Play](https://roygbiv36.github.io/strike-a-light/) | [strike-a-light](https://github.com/roygbiv36/strike-a-light) |
 | **Tilled** | A farming strategy board game with a 3D board | [Play](https://roygbiv36.github.io/tilled/) | [tilled](https://github.com/roygbiv36/tilled) |

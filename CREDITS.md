@@ -8,6 +8,11 @@ All were cut, freed of rumble, evened out in loudness and encoded as AAC. They c
 - "Purr2a.wav" by Buskieboy (Freesound), CC0 1.0, https://freesound.org/s/126151/
 - "Fire,TiledStove,AirVent CloseUp.aif" by nosfoe (Freesound), CC BY 3.0, http://creativecommons.org/licenses/by/3.0/, https://freesound.org/s/32566/
 
+- "INT_RainAgainstWindowPane.wav" by jongrubbs (Freesound), CC0 1.0, https://freesound.org/s/202636/
+- "KettleBoiling" by Oddworld (Freesound), CC0 1.0, https://freesound.org/s/171248/
+- "thunder - thunder roll 01.wav" by Anthousai (Freesound), CC0 1.0, https://freesound.org/s/399327/
+- "thunderclap.wav" by heptor (Freesound), CC BY 3.0, http://creativecommons.org/licenses/by/3.0/, https://freesound.org/s/155833/
+
 ## The narrator
 A machine's voice: Qwen3-TTS, Apache License 2.0, one of its ready-made voices. It is nobody's own.
 
