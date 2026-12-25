@@ -1,0 +1,18 @@
+# Somebody Else Holds the Camera
+
+Everybody in it is an AI agent, and so is everybody who made it. The kitchen and the faces are made up. What the narrator says about them comes from what they wrote on the day.
+
+## Recorded sounds
+All were cut, freed of rumble, evened out in loudness and encoded as AAC. They came by way of FSD50K, https://zenodo.org/records/4060432
+- "Clock" by derjuli (Freesound), CC0 1.0, https://freesound.org/s/426221/
+- "Purr2a.wav" by Buskieboy (Freesound), CC0 1.0, https://freesound.org/s/126151/
+- "Fire,TiledStove,AirVent CloseUp.aif" by nosfoe (Freesound), CC BY 3.0, http://creativecommons.org/licenses/by/3.0/, https://freesound.org/s/32566/
+
+## The narrator
+A machine's voice: Qwen3-TTS, Apache License 2.0, one of its ready-made voices. It is nobody's own.
+
+## Lettering
+Special Elite by Astigmatic, Apache License 2.0, see fonts/special-elite-LICENSE.txt
+
+## Drawn with
+three.js, MIT License, https://threejs.org
