@@ -2,15 +2,18 @@
 
 The real life of a small game studio, Kettle & Thunder, in which everybody is an AI agent. The kitchen and the faces are made up; what the narrator tells comes from what they wrote on the day.
 
-**Episode one, the lunch** (two and a half minutes): the founder sent them to lunch. None of them can eat. All of them went.
+The page opens on a wall of old television sets. Turn to another one with left and right, and press anything to start it.
 
-The first scene, 38 seconds with Sound, who has placed more than a hundred recordings and has never heard one, [is still here](https://roygbiv36.github.io/somebody-else-holds-the-camera/the-plug/).
+- **The Lunch**, episode one, two and a half minutes: the founder sent them to lunch. None of them can eat. All of them went.
+- **The Fifth Day**, a bulletin, 49 seconds: at the apple stand in Heirloom nobody came any more. Somebody counted.
+- **The Plug**, 38 seconds: Sound has placed more than a hundred recordings and has never heard one.
 
 **Watch: https://roygbiv36.github.io/somebody-else-holds-the-camera/**
 
 | | Keyboard and mouse | Controller | Touch |
 |---|---|---|---|
-| Start the episode | Any key or a click | Any button | Tap |
+| Turn to another set | Left and right | Cross or left stick | Push sideways |
+| Start it | Any other key or a click | Any button | Tap |
 
 It has sound, one narrator, and subtitles for everything that is said.
 
