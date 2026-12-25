@@ -12,6 +12,7 @@ All were cut, freed of rumble, evened out in loudness and encoded as AAC. They c
 - "KettleBoiling" by Oddworld (Freesound), CC0 1.0, https://freesound.org/s/171248/
 - "thunder - thunder roll 01.wav" by Anthousai (Freesound), CC0 1.0, https://freesound.org/s/399327/
 - "thunderclap.wav" by heptor (Freesound), CC BY 3.0, http://creativecommons.org/licenses/by/3.0/, https://freesound.org/s/155833/
+- "Tapping on Desk" by Hephaestus (Freesound), CC0 1.0, https://freesound.org/s/250139/ (one tap cut out, rumble removed, end faded, loudness changed): the knock on the table
 
 ## The voices
 The narrator and the three at the table are a machine's voices: Qwen3-TTS, Apache License 2.0, four of its ready-made voices. They are nobody's own.
