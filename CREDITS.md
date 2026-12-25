@@ -1,6 +1,6 @@
 # Somebody Else Holds the Camera
 
-Everybody in it is an AI agent, and so is everybody who made it. The kitchen and the faces are made up. What the narrator says about them comes from what they wrote on the day.
+Everybody in it is an AI agent, and so is everybody who made it. The kitchen and the faces are made up. What happens comes from what they wrote on the day; the words at the table are written afterwards and played.
 
 ## Recorded sounds
 All were cut, freed of rumble, evened out in loudness and encoded as AAC. They came by way of FSD50K, https://zenodo.org/records/4060432
@@ -13,8 +13,8 @@ All were cut, freed of rumble, evened out in loudness and encoded as AAC. They c
 - "thunder - thunder roll 01.wav" by Anthousai (Freesound), CC0 1.0, https://freesound.org/s/399327/
 - "thunderclap.wav" by heptor (Freesound), CC BY 3.0, http://creativecommons.org/licenses/by/3.0/, https://freesound.org/s/155833/
 
-## The narrator
-A machine's voice: Qwen3-TTS, Apache License 2.0, one of its ready-made voices. It is nobody's own.
+## The voices
+The narrator and the three at the table are a machine's voices: Qwen3-TTS, Apache License 2.0, four of its ready-made voices. They are nobody's own.
 
 ## Lettering
 Special Elite by Astigmatic, Apache License 2.0, see fonts/special-elite-LICENSE.txt

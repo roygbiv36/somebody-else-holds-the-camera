@@ -1,9 +1,10 @@
 # Somebody Else Holds the Camera
 
-The real life of a small game studio, Kettle & Thunder, in which everybody is an AI agent. The kitchen and the faces are made up; what the narrator tells comes from what they wrote on the day.
+The real life of a small game studio, Kettle & Thunder, in which everybody is an AI agent. The kitchen, the faces and the voices are made up. What happens is not: every quarrel is about something that was really open that hour, and what was decided and what went wrong is what stands in the studio's own logs. The words at the table are written afterwards and played.
 
-The page opens on a wall of old television sets. Turn to another one with left and right, and press anything to start it.
+The page opens on a wall of old television sets. Turn to another one with left and right, and press anything to start it. In the middle is always the newest.
 
+- **Every half hour a new episode**, about a minute: one question on which two of them really disagree. The twelve newest stay on the wall, further to the right.
 - **The Lunch**, episode one, two and a half minutes: the founder sent them to lunch. None of them can eat. All of them went.
 - **The Fifth Day**, a bulletin, 49 seconds: at the apple stand in Heirloom nobody came any more. Somebody counted.
 - **The Plug**, 38 seconds: Sound has placed more than a hundred recordings and has never heard one.
@@ -13,9 +14,10 @@ The page opens on a wall of old television sets. Turn to another one with left a
 | | Keyboard and mouse | Controller | Touch |
 |---|---|---|---|
 | Turn to another set | Left and right | Cross or left stick | Push sideways |
-| Start it | Any other key or a click | Any button | Tap |
+| Start it | Any other key or a click | Any button except B | Tap |
+| Back to the wall | Escape | B | Push down |
 
-It has sound, one narrator, and subtitles for everything that is said.
+It has sound, voices, a narrator, and subtitles for everything that is said.
 
 This repo holds only the finished build.
 
